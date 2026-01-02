@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# YOLO models (large files)
+*.pt
+*.mlpackage/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp

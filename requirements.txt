@@ -1,0 +1,17 @@
+# YOLO11 Nesne Takibi ve Sayma - Gerekli Kütüphaneler
+# Mac Mini M4 (Apple Silicon) için optimize edilmiştir.
+#
+# Kurulum:
+#   pip install -r requirements.txt
+
+# Ana kütüphaneler
+ultralytics>=8.3.0          # YOLO11 modeli ve inference
+opencv-python>=4.8.0        # Video işleme ve görselleştirme
+coremltools>=7.0            # CoreML model dönüştürme (Apple Silicon)
+
+# Opsiyonel - performans iyileştirmeleri
+numpy>=1.24.0               # Sayısal hesaplamalar
+pillow>=10.0.0              # Görüntü işleme
+
+# Not: PyTorch, ultralytics kurulumu sırasında otomatik olarak
+# Apple Silicon (MPS) destekli versiyonu ile yüklenecektir.
